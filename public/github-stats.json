@@ -1,0 +1,17 @@
+{
+  "repos": 51,
+  "stars": 37,
+  "followers": 15,
+  "topLanguages": [
+    "HTML",
+    "TypeScript",
+    "JavaScript",
+    "Python"
+  ],
+  "streak": {
+    "current": 0,
+    "longest": 0,
+    "totalThisYear": 0
+  },
+  "graphqlOk": false
+}

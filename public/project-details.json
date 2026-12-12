@@ -1,0 +1,98 @@
+{
+  "ai-threat-detection": {
+    "id": "ai-threat-detection",
+    "repo": "ArenRedd/ai-threat-detection",
+    "stars": 0,
+    "downloads": 0,
+    "latestReleaseAt": "2026-10-06T02:32:29Z",
+    "updatedAt": "2026-10-06T02:32:33Z"
+  },
+  "soc-automation-lab": {
+    "id": "soc-automation-lab",
+    "repo": "ArenRedd/soc-automation-lab",
+    "stars": 0,
+    "downloads": 0,
+    "latestReleaseAt": "2025-12-27T10:48:24Z",
+    "updatedAt": "2025-12-27T10:48:28Z"
+  },
+  "security-incident-response-automation": {
+    "id": "security-incident-response-automation",
+    "repo": "ArenRedd/security-incident-response-automation",
+    "stars": 0,
+    "downloads": 0,
+    "latestReleaseAt": "2026-09-23T15:04:46Z",
+    "updatedAt": "2026-11-01T01:46:08Z"
+  },
+  "advanced-blue-green-deployments": {
+    "id": "advanced-blue-green-deployments",
+    "repo": "ArenRedd/advanced-blue-green-deployments",
+    "stars": 0,
+    "downloads": 0,
+    "latestReleaseAt": "2026-09-23T15:04:22Z",
+    "updatedAt": "2026-11-01T01:45:06Z"
+  },
+  "tor-unveil": {
+    "id": "tor-unveil",
+    "repo": "ArenRedd/TOR-UNVEIL",
+    "stars": 0,
+    "downloads": 0,
+    "latestReleaseAt": "2025-11-15T05:52:11Z",
+    "updatedAt": "2025-12-28T07:27:12Z"
+  },
+  "Secure-Company-Network-Architecture": {
+    "id": "Secure-Company-Network-Architecture",
+    "repo": "ArenRedd/Secure-Company-Network-Architecture",
+    "stars": 1,
+    "downloads": 0,
+    "latestReleaseAt": "2025-12-26T07:19:17Z",
+    "updatedAt": "2026-01-27T14:08:11Z"
+  },
+  "k3s-ai-agent-platform": {
+    "id": "k3s-ai-agent-platform",
+    "repo": "ArenRedd/k3s-ai-agent-platform",
+    "stars": 2,
+    "downloads": 0,
+    "latestReleaseAt": "2026-11-21T12:57:28Z",
+    "updatedAt": "2026-11-22T04:30:20Z"
+  },
+  "ai-web-summarizer": {
+    "id": "ai-web-summarizer",
+    "repo": "ArenRedd/ai-web-summarizer",
+    "stars": 0,
+    "downloads": 0,
+    "latestReleaseAt": "2026-12-12T05:14:55Z",
+    "updatedAt": "2026-12-12T04:33:16Z"
+  },
+  "hermes-knowledge-skill": {
+    "id": "hermes-knowledge-skill",
+    "repo": "ArenRedd/hermes-knowledge-skill",
+    "stars": 1,
+    "downloads": 0,
+    "latestReleaseAt": "2026-10-02T10:07:15Z",
+    "updatedAt": "2026-10-30T09:21:47Z"
+  },
+  "hermes-forge-repo": {
+    "id": "hermes-forge-repo",
+    "repo": "ArenRedd/hermes-forge-repo",
+    "stars": 1,
+    "downloads": 0,
+    "latestReleaseAt": "2026-10-02T10:04:17Z",
+    "updatedAt": "2026-10-30T09:13:54Z"
+  },
+  "AI-Chatbot-using-LLaMA2": {
+    "id": "AI-Chatbot-using-LLaMA2",
+    "repo": "ArenRedd/AI-Chatbot-using-LLaMA2",
+    "stars": 28,
+    "downloads": 0,
+    "latestReleaseAt": "2025-06-03T06:31:42Z",
+    "updatedAt": "2026-12-06T21:50:48Z"
+  },
+  "cloud-file-storage-server": {
+    "id": "cloud-file-storage-server",
+    "repo": "ArenRedd/cloud-file-storage-server",
+    "stars": 1,
+    "downloads": 0,
+    "latestReleaseAt": "2025-05-31T13:07:45Z",
+    "updatedAt": "2026-03-09T05:19:52Z"
+  }
+}
