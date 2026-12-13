@@ -3,7 +3,7 @@ title: "IIT Bombay Finalist"
 description: "Top 30 Grand Finalists out of 2,200 teams with Smart SaltCare"
 app: "award"
 version: "Top 30"
-date: "2026-12-19"
+date: "2026-12-04"
 link: "https://anandram.me/#news"
 ---
 
