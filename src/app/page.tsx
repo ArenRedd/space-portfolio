@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import fs from "fs";
 import path from "path";
 import ReleaseSection from "@/components/ReleaseSection";
 import HomeClient from "@/components/HomeClient";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 import "@/styles/index/photos-switcher.css";
 import "@/styles/index/highlights.css";
