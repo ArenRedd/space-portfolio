@@ -10,6 +10,9 @@ import Cursor from "@/components/Cursor";
 import StickyLoveTab from "@/components/StickyLoveTab";
 
 export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
   title: "Anandram Mohan",
   description:
     "Cybersecurity student and cloud engineer from India specializing in secure cloud platforms. Currently building AI Threat Detection, SOC Lab, K3s AI Agent, and open-source security projects.",
